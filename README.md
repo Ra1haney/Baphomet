@@ -2,12 +2,12 @@
 
 <img src="app/src/main/res/drawable-nodpi/marauder_skull.png" width="120" alt="Marauder logo" />
 
-# Marauder Mobile
+# baphomet Mobile
 
 **An Android controller for the [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder).**
 Drive the firmware entirely over USB — no PC, no server, no extra hardware.
 
-by **Mohammed Ali** · GitHub [@0xsys](https://github.com/0xsys)
+by **ra1haney** · GitHub [@ra1haney](https://github.com/ra1haney)
 
 </div>
 
@@ -186,10 +186,10 @@ Until the interface is merged upstream, flash the build from the fork above.
 
 ## Credits
 
-- **Mohammed Ali** — GitHub [@0xsys](https://github.com/0xsys)
+- **ra1haney** — GitHub [@ra1haney](https://github.com/ra1haney)
 - Repository: <https://github.com/0xsys/ESP32-Marauder-Mobile>
 - ESP32 Marauder firmware by [justcallmekoko](https://github.com/justcallmekoko/ESP32Marauder)
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 Mohammed Ali.
+Released under the [MIT License](LICENSE) © 2026 ra1haney.
