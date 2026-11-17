@@ -1,60 +1,74 @@
 # Baphomet
-esp32 maruader mobile controller 
- 
-Marauder Mobile
-An Android controller for the ESP32 Marauder. Drive the firmware entirely over USB — no PC, no server, no extra hardware.
-by ra1haney · GitHub ra1haneyhttps://github.com/ra1haney 
-What it is
-Marauder Mobile is a native Kotlin / Jetpack Compose app that turns an Android phone into a full control surface for an ESP32 running the Marauder firmware. It talks to the board over USB-OTG serial and speaks the firmware's JSON serial interface (jsoninfo / jsonstatus / jsonlist / jsonmode + analyzer), so instead of scraping human-readable CLI text it consumes clean, structured @J {…} messages — letting you use the Marauder headlessly, without its screen.
-The UI mirrors the on-device menus (same titles, same ordering): WiFi → Sniffers / Scanners / Attacks / General, Bluetooth → Sniffers / Attacks, GPS, Device. Every command opens its own live results screen that streams in real time.
-Screenshots
-An ESP32 running Marauder firmware — that's it. No server, no desktop tool, no second device.
-•
-An Android phone (Android 8.0 / API 26+) with USB host / OTG support.
-•
-A USB-C / USB-OTG cable between the phone and the board.
-Supported serial bridges: Silicon Labs CP210x, CH340/CH9102, FTDI, PL2303, and Espressif native USB-CDC (ESP32-S2/S3/C3). The app can auto-launch when the board is plugged in.
-Usage
-1.
-Flash your ESP32 with a Marauder build that includes the JSON serial interface — see Firmware below (available from the fork until it lands upstream).
-2.
-Connect the board to your phone with a USB-OTG cable. Android offers to open Marauder and grants USB permission — or open the app first and tap Connect.
-3.
-The app opens the port at 115200 8N1, waits for the board to settle, then handshakes with jsoninfo and polls jsonstatus. The status panel shows board / firmware / capabilities, live scan mode, free heap and list counters.
-4.
-Browse the menus. Each entry runs a real firmware command and opens a live view:
-◦
-Lists — access points, stations, SSIDs, probes, IPs, AirTags (streamed via jsonlist).
-◦
-Analyzers — Channel / BT graphs and the Channel Summary bar chart, streamed screen-free from the asample / chan messages.
-◦
-Console — a raw serial terminal for anything not in the menus.
-⚠️ The attack and spam features (deauth, beacon spam, BLE spam, …) are for authorised testing only. Use them exclusively on devices and networks you own or have explicit permission to test. You are responsible for complying with local law.
-Features
-•
-📡 Full WiFi suite — sniffers, scanners, and attacks with live counters.
-•
-🔵 Bluetooth — BLE sniffers, AirTag detection, and BLE spam tools.
-•
-🛰️ GPS — data, NMEA stream, tracker, and points of interest.
-•
-📈 Live analyzers — Channel Analyzer, BT Analyzer, and Channel Summary.
-•
-🗂️ Structured device lists parsed straight from the firmware.
-•
-🖥️ Raw serial console.
-•
-🎨 Light & dark themes — toggle from the main screen; the choice persists.
-•
-🔌 Auto-detect & auto-connect on USB attach.
-Protocol (firmware ↔ app)
-•
-Upstream Marauder: https://github.com/justcallmekoko/ESP32Marauder
-Until the interface is merged upstream, flash the build from the fork above.
-Credits
-•
-ra1haney — GitHub @ra1haney
-•
-Repository: https://github.com/0xsys/ESP32-Marauder-Mobile
-•
-ESP32 Marauder firmware by justcallmekoko
+
+> ESP32 Marauder mobile controller
+
+Marauder Mobile is a native Kotlin / Jetpack Compose app that turns an Android phone into a full control surface for an ESP32 running Marauder firmware.
+
+Control the board entirely over USB — no PC, no server, no extra hardware.
+
+## Overview
+
+The app mirrors the firmware menu structure with a clean mobile interface:
+
+- WiFi → Sniffers / Scanners / Attacks / General
+- Bluetooth → Sniffers / Attacks
+- GPS
+- Device
+
+Every command opens a dedicated live view for results, lists, and analyzer output.
+
+## Features
+
+- 📡 Full WiFi suite with sniffers, scanners, and attacks
+- 🔵 Bluetooth tools for sniffing, AirTag detection, and BLE spam
+- 🛰️ GPS data, NMEA stream, trackers, and points of interest
+- 📈 Live analyzers for channel and Bluetooth activity
+- 🗂️ Structured device lists parsed directly from firmware output
+- 🖥️ Raw serial console for unsupported commands
+- 🎨 Light and dark themes with persistent preference
+- 🔌 Auto-detect and auto-connect on USB attach
+
+## Requirements
+
+- Android 8.0+ (API 26+)
+- USB Host / OTG support
+- USB-C / USB-OTG cable
+- ESP32 running Marauder firmware
+- Supported serial bridges: CP210x, CH340/CH9102, FTDI, PL2303, or native USB-CDC
+
+## Quick Start
+
+1. Flash your ESP32 with a Marauder build that includes the JSON serial interface.
+2. Connect the board to your phone using a USB-OTG cable.
+3. Open the app and allow USB permission when prompted.
+4. Browse the menus and launch commands directly from your phone.
+
+## Usage Notes
+
+The app opens the serial port at 115200 8N1, waits for the board to settle, then performs the initial handshake with `jsoninfo` and polls `jsonstatus`.
+
+This gives you:
+
+- live board and firmware status
+- capability detection
+- scan mode information
+- device and network data views
+- real-time analyzer output
+
+## Responsible Use
+
+⚠️ Attack and spam features are intended for authorized testing only.
+
+Use them only on devices and networks you own or have explicit permission to test.
+
+## Firmware
+
+- Upstream Marauder: https://github.com/justcallmekoko/ESP32Marauder
+- Until the interface is merged upstream, use the compatible fork build from the project maintainer.
+
+## Credits
+
+- Built by: ra1haney
+- GitHub: https://github.com/ra1haney
+- Repository: https://github.com/0xsys/ESP32-Marauder-Mobile
+- ESP32 Marauder firmware by justcallmekoko
