@@ -1,6 +1,6 @@
 # Baphomet
 esp32 maruader mobile controller 
- ![Marauder logo](app/src/main/res/drawable-nodpi/marauder_skull.png) 
+ 
 Marauder Mobile
 An Android controller for the ESP32 Marauder. Drive the firmware entirely over USB — no PC, no server, no extra hardware.
 by ra1haney · GitHub ra1haneyhttps://github.com/ra1haney 
@@ -8,14 +8,6 @@ What it is
 Marauder Mobile is a native Kotlin / Jetpack Compose app that turns an Android phone into a full control surface for an ESP32 running the Marauder firmware. It talks to the board over USB-OTG serial and speaks the firmware's JSON serial interface (jsoninfo / jsonstatus / jsonlist / jsonmode + analyzer), so instead of scraping human-readable CLI text it consumes clean, structured @J {…} messages — letting you use the Marauder headlessly, without its screen.
 The UI mirrors the on-device menus (same titles, same ordering): WiFi → Sniffers / Scanners / Attacks / General, Bluetooth → Sniffers / Attacks, GPS, Device. Every command opens its own live results screen that streams in real time.
 Screenshots
- ![Marauder Mobile running on an Android phone connected to an ESP32 Marauder](docs/screenshots/phone-esp32.jpg) 
- ![Main menu with centered logo, live status panel and credit](docs/screenshots/menu.png) 
- 
- ![WiFi menu — sniffers, scanners, attacks, general](docs/screenshots/wifi.png) 
- 
- ![Raw serial console showing the jsoninfo handshake](docs/screenshots/console.png) 
-Requirements
-•
 An ESP32 running Marauder firmware — that's it. No server, no desktop tool, no second device.
 •
 An Android phone (Android 8.0 / API 26+) with USB host / OTG support.
