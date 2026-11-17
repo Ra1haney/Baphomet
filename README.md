@@ -49,46 +49,6 @@ Features
 🔌 Auto-detect & auto-connect on USB attach.
 Protocol (firmware ↔ app)
 •
-App → device: plain firmware CLI commands + \n. JSON helpers: jsoninfo, jsonstatus, jsonmode 0|1, jsonlist a|s|c|i|p|t, and analyzer -t wifi|bt|chan.
-•
-Device → app: every machine-readable line is tagged @J  followed by a JSON object keyed by t (info, status, jsonmode, ap, sta, ssid, ip, probe, airtag, end, err, asample, chan). Any other line is treated as ordinary console text.
-See protocol/LineParser.kt and the firmware's JsonSerial.cpp for the source of truth.
-Themes
-The app ships a dark theme (default) and a light theme. Toggle it from the icon in the main screen's top bar; the choice is saved with DataStore and restored on next launch.
-Building
-Requirements: JDK 21, the Android SDK (compileSdk 35), and the bundled Gradle wrapper (8.9). Point local.properties at your SDK:
-sdk.dir=/path/to/Android/sdk
-Debug build + unit tests:
-./gradlew :app:assembleDebug :app:testDebugUnitTest
-Release build:
-./gradlew :app:assembleRelease
-The signed APK lands at app/build/outputs/apk/release/app-release.apk.
-Release signing
-Release signing is driven by an optional keystore.properties at the project root. It (and the keystore) are git-ignored and must never be committed. If the file is absent, the release build still compiles — just unsigned.
-Create a keystore and a matching properties file:
-keytool -genkeypair -v \
-  -keystore marauder-release.jks -alias marauder \
-  -keyalg RSA -keysize 2048 -validity 10000 \
-  -dname "CN=Your Name, O=YourOrg, C=XX"
-# keystore.properties  (project root; storeFile is resolved from here)
-storeFile=marauder-release.jks
-storePassword=your-store-password
-keyAlias=marauder
-keyPassword=your-key-password
-Keep the keystore and its passwords private — never put real credentials in this README, in READMEs, or anywhere in the repo. keystore.properties and *.jks are already git-ignored.
-Project layout
-app/src/main/java/com/marauder/mobile/
-├── data/          # menu catalog, list types, settings (DataStore)
-├── protocol/      # @J line parser + typed DeviceMessage model
-├── usb/           # USB-serial transport
-├── vm/            # MarauderViewModel (state + command orchestration)
-├── ui/            # Compose screens, components, theme
-└── MainActivity.kt
-Firmware
-This app needs an ESP32 Marauder firmware that includes the JSON serial interface. That support is added in my fork (submitted upstream via PR #1346):
-•
-Firmware fork that supports this app: https://github.com/0xsys/ESP32Marauder — branch feature/json-serial-interface. Grab a prebuilt .bin from its Releases, or build it from source.
-•
 Upstream Marauder: https://github.com/justcallmekoko/ESP32Marauder
 Until the interface is merged upstream, flash the build from the fork above.
 Credits
