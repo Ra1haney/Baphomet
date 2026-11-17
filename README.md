@@ -109,12 +109,11 @@ app/src/main/java/com/marauder/mobile/
 
 This app relies on Marauder firmware that includes JSON serial support. The compatible firmware is available from the project fork linked below.
 
-- Firmware fork: https://github.com/0xsys/ESP32Marauder
 - Upstream project: https://github.com/justcallmekoko/ESP32Marauder
 
 ## Credits
 
-- Mohammed Ali — GitHub: https://github.com/0xsys
+- ra1haney — GitHub: https://github.com/ra1haney
 - Repository: https://github.com/0xsys/ESP32-Marauder-Mobile
 - ESP32 Marauder firmware by justcallmekoko
 
