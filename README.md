@@ -1,5 +1,7 @@
 # Baphomet
 
+<img src="assets/baphomet-banner.svg" alt="Baphomet emblem" width="100%" />
+
 > ESP32 Marauder mobile controller
 
 Marauder Mobile is a native Kotlin / Jetpack Compose app that turns an Android phone into a full control surface for an ESP32 running Marauder firmware.

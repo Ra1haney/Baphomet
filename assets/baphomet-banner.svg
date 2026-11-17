@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Baphomet symbol</title>
+  <desc id="desc">A red occult emblem on black background.</desc>
+  <rect width="800" height="800" fill="#05070a"/>
+
+  <g fill="none" stroke="#b9392c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="400" cy="400" r="290"/>
+    <circle cx="400" cy="400" r="230"/>
+
+    <g fill="#b9392c" stroke="none">
+      <circle cx="400" cy="104" r="10"/>
+      <circle cx="400" cy="696" r="10"/>
+      <circle cx="104" cy="400" r="10"/>
+      <circle cx="696" cy="400" r="10"/>
+      <circle cx="180" cy="180" r="10"/>
+      <circle cx="620" cy="180" r="10"/>
+      <circle cx="180" cy="620" r="10"/>
+      <circle cx="620" cy="620" r="10"/>
+    </g>
+
+    <path d="M400 150 L400 250 M400 550 L400 650"/>
+    <path d="M150 400 L250 400 M550 400 L650 400"/>
+    <path d="M220 280 L290 350 M580 280 L510 350 M220 520 L290 450 M580 520 L510 450"/>
+  </g>
+
+  <g fill="none" stroke="#b9392c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M290 220 Q240 260 240 330 Q240 390 280 420 L320 395 Q300 350 300 310 Q300 265 330 235 Z"/>
+    <path d="M510 220 Q560 260 560 330 Q560 390 520 420 L480 395 Q500 350 500 310 Q500 265 470 235 Z"/>
+    <path d="M355 240 Q400 120 445 240"/>
+    <path d="M330 245 L290 170 L335 200 M470 245 L510 170 L465 200"/>
+  </g>
+
+  <g fill="#b9392c" opacity="0.9">
+    <path d="M400 245 L420 300 L400 430 L380 300 Z"/>
+    <path d="M250 410 Q320 360 355 430 L355 560 Q320 610 250 580 Q205 520 250 410 Z"/>
+    <path d="M550 410 Q480 360 445 430 L445 560 Q480 610 550 580 Q595 520 550 410 Z"/>
+    <path d="M360 470 Q400 520 440 470 L420 665 L380 665 Z"/>
+    <path d="M360 520 Q400 570 440 520 L425 620 L375 620 Z"/>
+  </g>
+
+  <g fill="none" stroke="#b9392c" stroke-width="4">
+    <path d="M400 260 C385 300, 330 335, 300 398 C266 468, 285 560, 400 590 C515 560, 534 468, 500 398 C470 335, 415 300, 400 260 Z"/>
+    <path d="M318 390 Q400 350 482 390"/>
+    <path d="M320 465 Q400 520 480 465"/>
+    <path d="M340 548 Q400 610 460 548"/>
+    <circle cx="400" cy="325" r="18" fill="#b9392c" stroke="none"/>
+    <circle cx="400" cy="510" r="12" fill="#b9392c" stroke="none"/>
+  </g>
+
+  <g fill="none" stroke="#b9392c" stroke-width="5" stroke-linecap="round">
+    <path d="M195 400 C170 420, 170 470, 195 490"/>
+    <path d="M605 400 C630 420, 630 470, 605 490"/>
+    <path d="M265 650 C290 610, 330 590, 365 615"/>
+    <path d="M535 650 C510 610, 470 590, 435 615"/>
+  </g>
+
+  <g fill="#b9392c" stroke="#b9392c" stroke-width="2">
+    <path d="M400 330 L406 350 L400 420 L394 350 Z"/>
+    <path d="M350 357 L375 385 L360 420 L334 385 Z"/>
+    <path d="M450 357 L425 385 L440 420 L466 385 Z"/>
+  </g>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
