@@ -1,5 +1,4 @@
-#Baphomet Mobile#
-
+Baphomet Mobile
 
 A native Android controller for ESP32 Marauder firmware.
 
@@ -9,19 +8,90 @@ What it does
 
 Baphomet Mobile connects directly to an ESP32 running compatible Marauder firmware and communicates through its JSON serial interface.
 
-Features include:
+The application allows users to:
 
-- WiFi network discovery and security analysis
-- Bluetooth and BLE device analysis
-- Live scanning and diagnostic output
-- Real-time device lists and analyzer information
-- Advanced serial console for firmware interaction
-- GPS data support
+Browse WiFi and Bluetooth menus
 
-The interface follows the Marauder menu structure, making it easier to manage and monitor compatible ESP32 devices from an Android phone.
+Perform wireless network discovery and security analysis
 
-Responsible use
+Monitor Bluetooth and BLE devices
 
-This application is intended for educational purposes, wireless security research, and authorized testing.
+Stream device lists and analyzer output in real time
 
-Only use security-testing functionality on networks and devices you own or have explicit permission to assess.
+Access an advanced serial console for firmware interaction
+
+The interface follows the Marauder menu structure, making it easier to manage compatible ESP32 devices from an Android phone.
+
+Requirements
+
+ESP32 running compatible Marauder firmware with JSON serial support
+
+Android 8.0+ (API 26+)
+
+USB host / OTG support
+
+USB-C or USB-OTG cable
+
+Supported serial bridges include CP210x, CH340/CH9102, FTDI, PL2303, and native ESP32 USB-CDC.
+
+Quick start
+
+Install compatible ESP32 Marauder firmware with JSON serial support.
+
+Connect the board to your phone using USB-OTG.
+
+Open the app and grant USB access when prompted.
+
+The app connects at 115200 8N1 and begins polling device status.
+
+Browse the available menus and device information.
+
+Use the application only with devices and networks you own or have explicit authorization to test.
+
+Features
+
+WiFi network discovery and monitoring
+
+Wireless security assessment tools
+
+Bluetooth and BLE device analysis
+
+GPS data support
+
+Live analyzers and channel summaries
+
+Structured device lists from firmware output
+
+Advanced serial console
+
+Light and dark themes
+
+Automatic USB device detection and connection
+
+Protocol
+
+The app uses the Marauder JSON serial protocol.
+
+App to device: Standard firmware commands and JSON helper commands such as jsoninfo, jsonstatus, jsonmode, jsonlist, and analyzer.
+
+Device to app: Machine-readable lines tagged with @J and JSON payloads.
+
+This interface is used for structured communication between the application and compatible firmware
+
+Firmware
+
+This application relies on compatible Marauder firmware with JSON serial support.
+
+Upstream project: https://github.com/justcallmekoko/ESP32Marauder
+
+Credits
+
+ra1haney — GitHub: https://github.com/ra1haney
+
+Original project: https://github.com/0xsys/ESP32-Marauder-Mobile
+
+ESP32 Marauder firmware by justcallmekoko
+
+License
+
+Released under the MIT License.
